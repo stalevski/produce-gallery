@@ -1,7 +1,13 @@
-dist
+﻿dist
 playwright-report
 test-results
 node_modules
 src/data/wikidata-snapshot.json
 package-lock.json
 src/assets/fonts
+# Vendored Copilot customizations: canonical copies live in how-i-build-apps and are
+# validated there (skills in both locations, agent frontmatter, mirror parity).
+.github/skills/
+.github/agents/
+.agents/skills/
+
