@@ -88,8 +88,8 @@ Touching one of these without touching its consumers is how bugs creep in.
   same ring becomes a faint white line. Use `ring-ink/X` when you _want_
   the ring to flip (focus rings); use `ring-black/X` only when you want
   it dark in both modes. The static card rings are intentionally
-  `ring-ink/5` - kept deliberately for the subtle dark-mode
-  highlight in 2026-04. Do not "fix" it without asking.
+  `ring-ink/5` - kept deliberately for the subtle dark-mode highlight in
+  2026-04. Do not "fix" it without asking.
 
 - **Dark-mode surface contrast is deliberately subtle.** `--c-surface`
   vs `--c-cream` differ by ~20 RGB units in dark mode. Bumping it to make
