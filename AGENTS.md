@@ -185,3 +185,8 @@ config artifacts are gitignored.
 `check:assertions` fails when a diff weakens a spec (`test.skip`, `toBeTruthy`,
 `force: true`, `waitForTimeout`). There is no unit-test tier in this repo — the
 Playwright smoke file is the suite.
+
+## Commit messages
+
+- Never add a `Co-authored-by: Copilot` (or any AI co-author) trailer to a commit message -
+  owner rule (2026-12-20). A global `commit-msg` hook rejects it.
